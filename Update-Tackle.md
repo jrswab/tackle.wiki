@@ -1,3 +1,4 @@
+## Updating a Witness
 1. Disable your witness
    - `update_witness "username" "url" "SMK1111111111111111111111111111111114T1Anm" {} true`
    - Replace `username` and `url` with your information.
@@ -18,3 +19,5 @@
 15. Unlock the wallet with your secret passphrase.
 16. Re-enable your witness.
 17. Re-lock your wallet (it seems whaled will run fine even if the wallet is locked and it's safer)
+
+## Updating an RPC and Seed node coming soon.
