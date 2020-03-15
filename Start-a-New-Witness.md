@@ -13,7 +13,7 @@ I'll be making a new walk through video with these updates as soon as developmen
 9. `./wallet.sh`
 10. `set_password *PickPassphrase*`
 11. `unlock <password set with set_password>`
-12. `import_key *Your Smoke Private Active Key*`
+12. `import_key *Your Whaleshares Private Active Key*`
 13. `suggest_brain_key`
     - This will give you three keys. A private brain key (all words), a private WIF, and a Public WIF in that order from top to bottom.
     - Save these in a safe place. If you can I recommend encrypting them.
