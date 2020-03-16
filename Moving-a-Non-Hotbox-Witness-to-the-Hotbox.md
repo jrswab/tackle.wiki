@@ -23,7 +23,7 @@
 12. Delete the created wls directory
    - `rm -rf wls`
    - !Make sure you are in the Tackle directory we created before running this command!
-13. Copy your backed up smoke directory to it's new location
+13. Copy your backed up wls directory to it's new location
    - `cp ~/wlsbackup ~/tackle/wls`
 14. `./run.sh`
 15. `./whaled.sh` and wait for your witness to catch up with the chain.
