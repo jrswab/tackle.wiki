@@ -32,7 +32,7 @@ I'll be making a new walk through video with these updates as soon as developmen
     - _No quotes around the key._
 19. Save and exit the config
     - In nano: ctrl + x then y to save the press enter to execute.
-20. Run `./whale.sh`
+20. Run `./whaled.sh`
     - Now the witness is running. Wait until you see `handled block ] Got 1 transactions on block` showing on the screen. Once you see them you can now enable your witness.
 21. `ctrl+b` then `1` to go back to the screen with your wallet.
 22. `update_witness "username" "url" "Public Key" {} true`
