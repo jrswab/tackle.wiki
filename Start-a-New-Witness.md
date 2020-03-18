@@ -1,7 +1,7 @@
 I'll be making a new walk through video with these updates as soon as development is complete with the new features. If at anytime while using this guide, these instructions are unclear or you get stuck please message me on Discord.
 1. Login to your new server; the host should provide you with root access details.
 2. [Download the latest release of setup.sh](https://github.com/jrswab/tackle/releases)
-   - `wget https://github.com/jrswab/hotbox/releases/download/v1.0.0/setup.sh`
+   - `wget https://github.com/jrswab/tackle/releases/download/v1.0.0/setup.sh`
    - Change `v1.0.0` to the most recent version as listed on the releases page.
 3. Run the script `sh setup.sh`
 4. Once completed; logout and log in as the new user you created during the setup.
