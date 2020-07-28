@@ -1,5 +1,5 @@
-# Welcome to the Hotbox wiki!
-The goal of this project is to make running a witness for whaleshares.io more predictable, reliable, and easy.
+# Welcome to the Tackle wiki!
+The goal of this project is to make running a witness for Graphine blockchains more predictable, reliable, and easy.
 
 If you have any ideas on how to make this better please let me know or submit a pull request.
 
